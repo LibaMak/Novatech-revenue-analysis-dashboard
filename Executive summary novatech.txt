@@ -1,0 +1,36 @@
+Marketing funnel
+The sheet provides a comprehensive overview of marketing campaign performance, tracking $12.36M in total spend, $1.13M in attributed revenue, 2,240 leads, and conversion metrics across multiple channels and campaigns.
+
+Direct Mail dominates channel performance with a 48.99% closed-won rate, significantly outperforming Partner Referral (31.1%) and Paid Social (22.77%).
+
+The lead-to-deal funnel shows strong progression, with 848 Qualified Leads and 412 Closed Won deals out of 2,240 total leads.
+
+NovaPulse Launch generated the highest attributed revenue at $394,156.59, while Digital Retarget had the highest spend at $2,423,781.95, suggesting notable efficiency differences across campaigns.
+
+The overall response rate stands at 27.19%, with total attributed revenue representing roughly 9% of <a href="72df6449-b0f0-46d8-8b1a-84d40646efe7_fa32cd30-817b-47dd-8dba-aa6190e34</completion>
+--------------------------------------------------------------------------------------------------------------------------------------
+
+Sales Pipeline
+The sheet provides a comprehensive sales performance dashboard tracking deal metrics, revenue breakdowns, manager effectiveness, and loss analysis across 499 total opportunities.
+
+The overall win rate is 63.13% with Closed-Won Revenue of $707,201.00 and an average won deal size of $2,245.08, while deals take an average of 66.76 days to close.
+
+NovaPulse Professional leads revenue by product at 208,724, with Enterprise being the top company size tier at 319,423.
+
+David Kim is the top-performing manager with 174,158 in deal_value and the highest win rate at 0.71.
+
+Of 184 lost opportunities, No Decision Made and Poor Product Fit each account for 43, highlighting indecision and product-market alignment as key challenges.
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+Customer Health
+The sheet provides an overview of customer support operations, tracking ticket volume, resolution efficiency, and account health across product areas.
+
+Out of 3,000 total support tickets, 50 are critical and 59 remain unresolved, signaling a manageable but notable backlog.
+
+Notifications (601) and Analytics Dashboard (597) are the top product areas by ticket volume, while Data Pipeline (310) has the fewest.
+
+Average resolution time is 58.69 hours with minimal variation across priority levels, suggesting priority is not significantly influencing resolution speed.
+
+69 at-risk accounts have been identified, and customer sentiment is predominantly neutral (1,953), with negative sentiment (684) far outpacing positive (304).
